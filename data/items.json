@@ -1,0 +1,335 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+    "data": [
+        {
+            "name": "Level 1",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 2",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 3",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 4",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 5",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 6",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 7",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 8",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 9",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 10",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 11",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 12",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 13",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 14",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 15",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 16",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 17",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 18",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 19",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 20",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 21",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 22",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 23",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 24",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 25",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 26",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 27",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 28",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 29",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 30",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 31",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 32",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 33",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 34",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 35",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 36",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 37",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 38",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 39",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 40",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 41",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 42",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 43",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 44",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 45",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 46",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 47",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 48",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 49",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 50",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 51",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+        {
+            "name": "Level 52",
+            "count": 1,
+            "progression": true,
+            "category": ["Levels"]
+        },
+		{
+			"name": "Level Stone A",
+			"count": 1,
+			"progression": true,
+			"category": ["Stones"]
+		},
+		{
+			"name": "Level Stone B",
+			"count": 1,
+			"progression": true,
+			"category": ["Stones"]
+		},
+		{
+			"name": "Level Stone C",
+			"count": 1,
+			"progression": true,
+			"category": ["Stones"]
+		}
+    ]
+}

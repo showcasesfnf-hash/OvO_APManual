@@ -1,0 +1,322 @@
+{
+	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+    "data": [
+        {
+            "name": "All Levels Complete",
+            "requires": "|Level Stone A| AND |Level Stone B| AND |Level Stone C|"
+        },
+        {
+            "name": "Level 1 Complete"
+        },
+		{
+            "name": "Level 1 Coin Collected"
+        },
+		{
+            "name": "Level 2 Completed"
+        },
+		{
+            "name": "Level 2 Coin Collected"
+        },
+		{
+            "name": "Level 3 Completed"
+        },
+		{
+            "name": "Level 3 Coin Collected"
+        },
+		{
+            "name": "Level 4 Complete"
+        },
+		{
+            "name": "Level 4 Coin Collected"
+        },
+		{
+            "name": "Level 5 Complete"
+        },
+		{
+            "name": "Level 5 Coin Collected"
+        },
+		{
+            "name": "Level 6 Complete"
+        },
+		{
+            "name": "Level 6 Coin Collected"
+        },
+		{
+            "name": "Level 7 Complete"
+        },
+		{
+            "name": "Level 7 Coin Collected"
+        },
+		{
+            "name": "Level 8 Complete"
+        },
+		{
+            "name": "Level 8 Coin Collected"
+        },
+        {
+            "name": "Level 9 Complete"
+        },
+		{
+            "name": "Level 9 Coin Collected"
+        },
+		{
+            "name": "Level 10 Complete"
+        },
+		{
+            "name": "Level 10 Coin Collected"
+        },
+		{
+            "name": "Level 11 Complete"
+        },
+		{
+            "name": "Level 11 Coin Collected"
+        },
+		{
+            "name": "Level 12 Complete"
+        },
+		{
+            "name": "Level 12 Coin Collected"
+        },
+		{
+            "name": "Level 13 Complete"
+        },
+		{
+            "name": "Level 13 Coin Collected"
+        },
+		{
+            "name": "Level 14 Complete"
+        },
+		{
+            "name": "Level 14 Coin Collected"
+        },
+		{
+            "name": "Level 15 Complete"
+        },
+		{
+            "name": "Level 15 Coin Collected"
+        },
+		{
+            "name": "Level 16 Complete"
+        },
+		{
+            "name": "Level 16 Coin Collected"
+		},
+		{
+            "name": "Level 17 Complete"
+        },
+		{
+            "name": "Level 17 Coin Collected"
+        },
+		{
+            "name": "Level 18 Complete"
+        },
+		{
+            "name": "Level 18 Coin Collected"
+        },
+		{
+            "name": "Level 19 Complete"
+        },
+		{
+            "name": "Level 19 Coin Collected"
+        },
+		{
+            "name": "Level 20 Complete"
+        },
+		{
+            "name": "Level 20 Coin Collected"
+        },
+		{
+            "name": "Level 21 Complete"
+        },
+		{
+            "name": "Level 21 Coin Collected"
+        },
+		{
+            "name": "Level 22 Complete"
+        },
+		{
+            "name": "Level 22 Coin Collected"
+        },
+		{
+            "name": "Level 23 Complete"
+        },
+		{
+            "name": "Level 23 Coin Collected"
+        },
+		{
+            "name": "Level 24 Complete"
+        },
+		{
+            "name": "Level 24 Coin Collected"
+        },
+		{
+            "name": "Level 25 Complete"
+        },
+		{
+            "name": "Level 25 Coin Collected"
+        },
+		{
+            "name": "Level 26 Complete"
+        },
+		{
+            "name": "Level 26 Coin Collected"
+        },
+		{
+            "name": "Level 27 Complete"
+        },
+		{
+            "name": "Level 27 Coin Collected"
+        },
+		{
+            "name": "Level 28 Complete"
+        },
+		{
+            "name": "Level 28 Coin Collected"
+        },
+		{
+            "name": "Level 29 Complete"
+        },
+		{
+            "name": "Level 29 Coin Collected"
+        },
+		{
+            "name": "Level 30 Complete"
+        },
+		{
+            "name": "Level 30 Coin Collected"
+        },
+		{
+            "name": "Level 31 Complete"
+        },
+		{
+            "name": "Level 31 Coin Collected"
+        },
+		{
+            "name": "Level 32 Complete"
+        },
+		{
+            "name": "Level 32 Coin Collected"
+		},
+		{
+            "name": "Level 33 Complete"
+        },
+		{
+            "name": "Level 33 Coin Collected"
+        },
+		{
+            "name": "Level 34 Complete"
+        },
+		{
+            "name": "Level 34 Coin Collected"
+        },
+		{
+            "name": "Level 35 Complete"
+        },
+		{
+            "name": "Level 35 Coin Collected"
+        },
+		{
+            "name": "Level 36 Complete"
+        },
+		{
+            "name": "Level 36 Coin Collected"
+        },
+		{
+            "name": "Level 37 Complete"
+        },
+		{
+            "name": "Level 37 Coin Collected"
+        },
+		{
+            "name": "Level 38 Complete"
+        },
+		{
+            "name": "Level 38 Coin Collected"
+        },
+		{
+            "name": "Level 39 Complete"
+        },
+		{
+            "name": "Level 39 Coin Collected"
+        },
+		{
+            "name": "Level 40 Complete"
+        },
+		{
+            "name": "Level 40 Coin Collected"
+        },
+		{
+            "name": "Level 41 Complete"
+        },
+		{
+            "name": "Level 41 Coin Collected"
+        },
+		{
+            "name": "Level 42 Complete"
+        },
+		{
+            "name": "Level 42 Coin Collected"
+        },
+		{
+            "name": "Level 43 Complete"
+        },
+		{
+            "name": "Level 43 Coin Collected"
+        },
+		{
+            "name": "Level 44 Complete"
+        },
+		{
+            "name": "Level 44 Coin Collected"
+        },
+		{
+            "name": "Level 45 Complete"
+        },
+		{
+            "name": "Level 45 Coin Collected"
+        },
+		{
+            "name": "Level 46 Complete"
+        },
+		{
+            "name": "Level 46 Coin Collected"
+        },
+		{
+            "name": "Level 47 Complete"
+        },
+		{
+            "name": "Level 47 Coin Collected"
+        },
+		{
+            "name": "Level 48 Complete"
+        },
+		{
+            "name": "Level 48 Coin Collected"
+        },
+		{
+            "name": "Level 49 Complete"
+        },
+		{
+            "name": "Level 49 Coin Collected"
+        },
+		{
+            "name": "Level 50 Complete"
+        },
+		{
+            "name": "Level 50 Coin Collected"
+        },
+		{
+            "name": "Level 51 Complete"
+        },
+		{
+            "name": "Level 51 Coin Collected"
+        },
+		{
+            "name": "Level 52 Complete"
+        },
+		{
+            "name": "Level 52 Coin Collected"
+        }
+    ]
+}
+
